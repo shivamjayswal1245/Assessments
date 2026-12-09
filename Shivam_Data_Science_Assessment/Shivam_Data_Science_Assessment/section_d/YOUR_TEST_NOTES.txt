@@ -1,0 +1,1 @@
+Complete this yourself after testing without AI.\n\n1. I tested the program with: ______________________________\n2. I noticed this problem or limitation: ______________________________\n3. I changed ______________________________ to fix/improve it.\n4. After testing again, ______________________________\n
